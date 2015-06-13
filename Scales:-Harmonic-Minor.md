@@ -1,8 +1,6 @@
-## Harmonic Minor
+### A Harmonic Minor
 
 Scale spelling: 1 2 b3 4 5 b6 7 8
-
-### A Harmonic Minor
 
 Scale: A B C D E F G# A
 
