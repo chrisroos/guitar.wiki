@@ -25,3 +25,16 @@ Scale spelling: 1 b3 5 b7 9
 
       Spelling: 1  5  b7  b3  5  9
       Notes:    G  D  F   Bb  D  A
+
+### Cm9 - 5th string
+
+         E A D G B E
+         X         X
+      I  | | 1 | | |
+     II  | | | | | |
+    III  | 2 | 3 4 |
+     IV  | | | | | |
+      V  | | | | | |
+
+      Spelling: 1  b3  b7  9
+      Notes:    C  Eb  Bb  D
