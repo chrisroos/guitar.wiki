@@ -2,7 +2,7 @@ Scale spelling: 1 b3 4 b5 5 b7 8
 
 ## E Blues
 
-Scale: E Gb A Bb B Db E
+Scale: E G A Bb B D E
 
 ### Open
 
