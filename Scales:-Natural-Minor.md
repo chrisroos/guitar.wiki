@@ -2,7 +2,7 @@ Scale spelling: 1 2 b3 4 5 b6 b7 8
 
 ## E Natural Minor
 
-Scale: E F G A B C D E
+Scale: E F# G A B C D E
 
 ### Open
 
