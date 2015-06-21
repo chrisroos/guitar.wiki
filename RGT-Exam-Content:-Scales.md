@@ -63,12 +63,11 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 * Chromatic scale – 2 octaves.
 * In 8ths: Major scale and Pentatonic Minor scale – 1 octave.
 * In 3rds: Major scale – 1 octave.
-* 1 octave arpeggios in two different fingerboard positions:
-  * Augmented 5th
-  * Diminished 7th
-  * Minor 9th
-  * Dominant 9th
-  * Major 9th
+* 1 octave Augmented 5th arpeggio in two different fingerboard positions.
+* 1 octave Diminished 7th arpeggio in two different fingerboard positions.
+* 1 octave Minor 9th arpeggio in two different fingerboard positions.
+* 1 octave Dominant 9th arpeggio in two different fingerboard positions.
+* 1 octave Major 9th arpeggio in two different fingerboard positions.
 
 ## Grade 7
 
