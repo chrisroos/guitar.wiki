@@ -41,19 +41,19 @@ In 2 different fingerboard positions:
 
 In 2 different fingerboard positions:
 
-* All Major 6ths.
-* All Minor 6ths.
-* All Sus 4ths.
+* [[All Major 6ths|Chords:-Major-6th]].
+* [[All Minor 6ths|Chords:-Minor-6th]].
+* [[All Sus 4ths|Chords:-Suspended-4th]].
 
 ## Grade 6
 
 In 2 different fingerboard positions:
 
-* All Major 9ths.
-* All Minor 9ths.
-* All Dominant 9ths.
-* All Diminished 7ths.
-* All Augmented 5ths.
+* [[All Major 9ths|Chords:-Major-9th]].
+* [[All Minor 9ths|Chords:-Minor-9th]].
+* [[All Dominant 9ths|Chords:-Dominant-9th]].
+* [[All Diminished 7ths|Chords:-Diminished-7th]].
+* [[All Augmented 5ths|Chords:-Augmented-5th]].
 
 ## Grade 7
 
