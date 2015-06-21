@@ -1,3 +1,5 @@
+Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Electric-Guitar-Exam-Info-Booklet-2013_web.pdf).
+
 ## Preliminary Grade
 
 Open chords:
