@@ -44,7 +44,7 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 
 * [[1 octave Pentatonic Minor scale in 5 different fingerboard positions|Scales:-Pentatonic-minor:-1-octave,-5-positions]].
 * [[1 octave Blues scale in 5 different fingerboard positions|Scales:-Blues:-1-octave,-5-positions]].
-* [[1 octave Major scale in 3 different fingerboard positions|Scales:-Major:-1-octave,-5-positions]].
+* 1 octave Major scale in 3 different fingerboard positions.
 * 2 octave Pentatonic Major scale in 3 different fingerboard positions.
 * [[2 octave Harmonic Minor scale|Scales:-Harmonic-Minor]].
 * [[1 octave Pentatonic Minor scale in 5ths|Scales:-Pentatonic-minor:-1-octave,-fifths]].
@@ -58,10 +58,11 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 ## Grade 6
 
 * [[Natural Minor scale – 1 octave in 5 different fingerboard positions|Scales:-Natural-minor:-1-octave,-5-positions]].
-* Major scale – 1 octave in 5 different fingerboard positions.
+* [[Major scale – 1 octave in 5 different fingerboard positions|Scales:-Major:-1-octave,-5-positions]].
 * Dorian modal scale and Mixolydian modal scale – 2 octaves.
 * Chromatic scale – 2 octaves.
-* In 8ths: Major scale and Pentatonic Minor scale – 1 octave.
+* In 8ths: Pentatonic Minor scale – 1 octave.
+* In 8ths: Major scale – 1 octave.
 * In 3rds: Major scale – 1 octave.
 * 1 octave Augmented 5th arpeggio in two different fingerboard positions.
 * 1 octave Diminished 7th arpeggio in two different fingerboard positions.
