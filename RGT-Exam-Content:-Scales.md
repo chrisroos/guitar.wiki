@@ -27,9 +27,8 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 * 2 octave Pentatonic Minor scale.
 * 2 octave Blues scale.
 * 2 octave Natural Minor scale.
-* 2 octave fretted arpeggios:
-  * [Major](../Arpeggios:-Major)
-  * [Minor](../Arpeggios:-Minor)
+* [2 octave Major arpeggio](../Arpeggios:-Major).
+* [2 octave Minor arpeggio](../Arpeggios:-Minor).
 
 ## Grade 4
 
@@ -37,10 +36,9 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 * 2 octave Pentatonic Major scales in 2 different fingerboard positions.
 * 2 octave Blues scales in 2 different fingerboard positions.
 * 2 octave Natural Minor scales in 2 different fingerboard positions.
-* 2 octave fretted arpeggios:
-  * [Minor 7th](../Arpeggios:-Minor-7th#a-minor-7th-arpeggio---2-octaves)
-  * [Dominant 7th](../Arpeggios:-Dominant-7th#a-dominant-7th-arpeggio---2-octaves)
-  * [Major 7th](../Arpeggios:-Major-7th#a-major-7th-arpeggio---2-octaves)
+* [2 octave Minor 7th arpeggio](../Arpeggios:-Minor-7th#a-minor-7th-arpeggio---2-octaves).
+* [2 octave Dominant 7th arpeggio](../Arpeggios:-Dominant-7th#a-dominant-7th-arpeggio---2-octaves).
+* [2 octave Major 7th arpeggio](../Arpeggios:-Major-7th#a-major-7th-arpeggio---2-octaves).
 
 ## Grade 5
 
@@ -50,13 +48,12 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 * 2 octave Pentatonic Major scale in 3 different fingerboard positions.
 * 2 octave Harmonic Minor scale.
 * 1 octave Pentatonic Minor scale in 5ths.
-* 1 octave arpeggios in 2 different fingerboard positions:
-  * [Minor 7th](../Arpeggios:-Minor-7th#a-minor-7th-arpeggio---1-octave-2-positions)
-  * [Major 7th](../Arpeggios:-Major-7th#a-major-7th-arpeggio---1-octave-2-positions)
-  * [Dominant 7th](../Arpeggios:-Dominant-7th#a-dominant-7th-arpeggio---1-octave-2-positions)
-  * [Suspended 4th](../Arpeggios:-Suspended-4th)
-  * [Major 6th](../Arpeggios:-Major-6th)
-  * [Minor 6th](../Arpeggios:-Minor-6th)
+* [1 octave Minor 7th arpeggio in 2 different fingerboard positions](../Arpeggios:-Minor-7th#a-minor-7th-arpeggio---1-octave-2-positions).
+* [1 octave Major 7th arpeggio in 2 different fingerboard positions](../Arpeggios:-Major-7th#a-major-7th-arpeggio---1-octave-2-positions).
+* [1 octave Dominant 7th arpeggio in 2 different fingerboard positions](../Arpeggios:-Dominant-7th#a-dominant-7th-arpeggio---1-octave-2-positions).
+* [1 octave Suspended 4th arpeggio in 2 different fingerboard positions](../Arpeggios:-Suspended-4th).
+* [1 octave Major 6th arpeggio in 2 different fingerboard positions](../Arpeggios:-Major-6th).
+* [1 octave Minor 6th arpeggio in 2 different fingerboard positions](../Arpeggios:-Minor-6th).
 
 ## Grade 6
 
