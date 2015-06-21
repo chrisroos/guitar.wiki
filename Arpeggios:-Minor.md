@@ -1,6 +1,6 @@
 Scale spelling: 1 b3 5 8
 
-### C Major
+### C Minor
 
 Scale: C Eb G C
 
