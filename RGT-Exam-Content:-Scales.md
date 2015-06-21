@@ -61,7 +61,7 @@ Transcribed from the [RGT Exam book PDF](http://www.rgt.org/downloads/exams/Elec
 * [[Major scale – 1 octave in 5 different fingerboard positions|Scales:-Major:-1-octave,-5-positions]].
 * Dorian modal scale and Mixolydian modal scale – 2 octaves.
 * Chromatic scale – 2 octaves.
-* In 8ths: Pentatonic Minor scale – 1 octave.
+* [[In 8ths: Pentatonic Minor scale – 1 octave|https://github.com/chrisroos/guitar/wiki/Scales:-Pentatonic-minor:-1-octave,-eighths]].
 * In 8ths: Major scale – 1 octave.
 * In 3rds: Major scale – 1 octave.
 * 1 octave Augmented 5th arpeggio in two different fingerboard positions.
