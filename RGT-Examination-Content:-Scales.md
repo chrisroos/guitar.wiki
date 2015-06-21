@@ -1,0 +1,76 @@
+## Preliminary Grade
+
+* C Major scale – 1 octave.
+* G Pentatonic Major scale – 1 octave.
+* A Natural Minor scale – 1 octave.
+* E Blues scale – 1 octave.
+
+## Grade 1
+
+* ‘Open’ scales of E Natural Minor, E Blues and G Pentatonic Major – 2 octaves.
+* ‘Fretted’ scales of A Major and A Pentatonic Minor – 2 octaves.
+
+## Grade 2
+
+* C Major and G Major – 2 octaves.
+* B Pentatonic Minor – 2 octaves.
+* A Natural Minor – 2 octaves.
+* D Pentatonic Major – 2 octaves.
+* A Blues and G Blues – 2 octaves.
+
+## Grade 3
+
+* 2 octave Major scale.
+* 2 octave Pentatonic Major scale.
+* 2 octave Pentatonic Minor scale.
+* 2 octave Blues scale.
+* 2 octave Natural Minor scale.
+* All Major and Minor 2 octave fretted arpeggios.
+
+## Grade 4
+
+* 2 octave Major scales in 2 different fingerboard positions.
+* 2 octave Pentatonic Major scales in 2 different fingerboard positions.
+* 2 octave Blues scales in 2 different fingerboard positions.
+* 2 octave Natural Minor scales in 2 different fingerboard positions.
+* All Minor 7th, Dominant 7th and Major 7th 2 octave fretted arpeggios.
+
+## Grade 5
+
+* 1 octave Pentatonic Minor scale in 5 different fingerboard positions.
+* 1 octave Blues scale in 5 different fingerboard positions
+* 1 octave Major scale in 3 different fingerboard positions.
+* 2 octave Pentatonic Major scale in 3 different fingerboard positions.
+* 2 octave Harmonic Minor scale.
+* 1 octave Pentatonic Minor scale in 5ths.
+* All Minor 7th, Major 7th, Dominant 7th, Suspended 4th, Major 6th, Minor 6th 1 octave arpeggios in 2 different fingerboard positions.
+
+## Grade 6
+
+* Natural Minor scale – 1 octave in 5 different fingerboard positions.
+* Major scale – 1 octave in 5 different fingerboard positions.
+* Dorian modal scale and Mixolydian modal scale – 2 octaves.
+* Chromatic scale – 2 octaves.
+* In 8ths: Major scale and Pentatonic Minor scale – 1 octave.
+* In 3rds: Major scale – 1 octave.
+* 1 octave arpeggios in two different fingerboard positions – Augmented 5th, Diminished 7th, Minor 9th, Dominant 9th, Major 9th.
+
+## Grade 7
+
+* 1 octave Pentatonic Major scale in 5 different fingerboard positions.
+* 2 octave Dorian modal scale and Mixolydian modal scale, both in 2 different fingerboard positions.
+* 2 octave Phrygian modal scale and Lydian modal scale.
+* In 8ths: 1 octave Natural Minor scale.
+* 2 octave Whole-tone scale.
+* 3 octave Pentatonic Minor scale and Blues scale in the keys of F to C inclusive.
+* 1 octave Minor 7th and Dominant 7th arpeggios including  or D 5ths and/or  or D 9ths.
+
+## Grade 8
+
+* 3 octave Chromatic scale F to C inclusive.
+* 1 octave Dorian and Mixolydian modal scales, in 3 different fingerboard positions.
+* 1 octave Phrygian and Lydian modal scales, in 2 different fingerboard positions.
+* 3 octave Major scale in the keys of F# to C inclusive.
+* 3 octave Natural Minor scale in the keys of F to C inclusive.
+* 2 octave Locrian modal scale.
+* 1 octave Dominant 11th and Dominant 13th arpeggios.
