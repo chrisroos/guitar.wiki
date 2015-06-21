@@ -21,7 +21,6 @@ Open chords:
 
 * Non-barré chords – Am7, Bm, C7, Em7, FMaj7, G7, GMaj7.
 * Chords using half-barré – Dm7, F, F#m.
-* All requirements from the previous grade.
 
 ## Grade 3
 
@@ -50,8 +49,11 @@ In 2 different fingerboard positions:
 
 In 2 different fingerboard positions:
 
-* All Major 9ths, Minor 9ths and Dominant 9ths.
-* All Diminished 7ths and Augmented 5th chords.
+* All Major 9ths.
+* All Minor 9ths.
+* All Dominant 9ths.
+* All Diminished 7ths.
+* All Augmented 5ths.
 
 ## Grade 7
 
