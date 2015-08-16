@@ -1,4 +1,4 @@
-A major in 3rds
+A major in 3rds.
 
 Also see Page 11 of RGT Grade 6 book for 1 octave alternative.
 
