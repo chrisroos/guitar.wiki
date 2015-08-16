@@ -1,5 +1,7 @@
 A major in 3rds
 
+Also see Page 11 of RGT Grade 6 book for 1 octave alternative.
+
 ```
 Position:  I    II   III  IV   V    VI   VII  VIII
 Root:      A    B    C#   D    E    F#   G#   A
